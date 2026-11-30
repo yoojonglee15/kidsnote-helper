@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-11-30 08:33",
+  "updated_at": "2026-11-30 12:56",
   "child_info": "HelenDoron (2026 5yrs Honeybees)",
   "posts": [
+    {
+      "id": 42,
+      "external_id": "kn_공지사항_74475148",
+      "source_type": "공지사항",
+      "title": "12월 식단표",
+      "content": "안녕하세요? 12월 식단표 입니다.",
+      "post_date": "2026-11-30",
+      "images": [
+        "https://up-kids-kage.kakao.com/dn/BoFJj/dJMb99WfVEV/LicfZV4vQC1kk5tuO4H9R1/img.jpg"
+      ],
+      "summary": "12월 식단표 안내 및 12월 23일(수)부터 25일(금)까지 진행되는 겨울 방학 일정입니다.",
+      "created_at": "2026-11-30T03:56:05"
+    },
+    {
+      "id": 41,
+      "external_id": "kn_공지사항_74476761",
+      "source_type": "공지사항",
+      "title": "December Library Recommended Book List",
+      "content": "December Library Recommended Book List",
+      "post_date": "2026-11-30",
+      "images": [
+        "https://up-kids-kage.kakao.com/dn/oGH3g/dJMb999H1Nk/gAF2Kn6k866vYUeyP5tMkk/img.png"
+      ],
+      "summary": "12월 도서관 추천 도서 목록 안내입니다. 아이와 함께 해당 도서들을 읽어보시길 권장합니다.",
+      "created_at": "2026-11-30T03:56:05"
+    },
     {
       "id": 40,
       "external_id": "kn_알림장_1489335416",
@@ -1684,6 +1710,24 @@
       "created_at": "2026-11-27T08:21:11"
     },
     {
+      "id": 109,
+      "post_id": 41,
+      "target_date": "2026-12-01",
+      "date_label": "12월 1일 (화)",
+      "event_title": "12월 도서관 추천 도서",
+      "category": "해야할일",
+      "item_text": "12월 추천 도서 확인 및 독서",
+      "detail": "추천 도서: I'm the Biggest Thing in the Ocean!, I Need a Hug, Suzy Goose and the Christmas Star, Here Comes Santa Cat",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-11-30T03:56:05"
+    },
+    {
       "id": 66,
       "post_id": 28,
       "target_date": "2026-12-02",
@@ -2234,6 +2278,24 @@
       "contacts": [],
       "is_checked": 0,
       "created_at": "2026-11-27T08:21:11"
+    },
+    {
+      "id": 110,
+      "post_id": 42,
+      "target_date": "2026-12-23",
+      "date_label": "12월 23일 (수)",
+      "event_title": "겨울 방학 (Winter Vacation)",
+      "category": "행사",
+      "item_text": "겨울 방학 일정 확인",
+      "detail": "12월 23일(수)부터 12월 25일(금)까지 겨울 방학 기간입니다.",
+      "contacts": [
+        {
+          "name": "원 대표번호",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-11-30T03:56:05"
     },
     {
       "id": 59,
