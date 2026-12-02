@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-02 13:54",
+  "updated_at": "2026-12-02 18:21",
   "child_info": "HelenDoron (2026 5yrs Honeybees)",
   "posts": [
+    {
+      "id": 47,
+      "external_id": "kn_알림장_1491776496",
+      "source_type": "알림장",
+      "title": "✅️ 숙제 점검이 완료된 Go far with phonics 3 Homework ",
+      "content": "✅️ 숙제 점검이 완료된 Go far with phonics 3 Homework Book 을 보내드립니다.\n이번주 숙제는 p.18-21 까지 입니다.\n숙제 완료 후 다음주 수요일에 원으로 보내주세요!\n\n✅️ 내일은 ETM 수업이 있는 날입니다.\n활동하기 편한 복장으로 등원합니다!\n\n\n🐝 Speaking\nRed, orange, yellow, green, blue, indigo, violet 색을 flashcards로 익히고, \nRainbow 만들기 activity를 해보았어요.\nWho's got red?\nI've got red.\nIt's a rainbow!\nFood or not food 를 구분하여 분리하는 activity를 해보았어요.\nThe salad is food.\nThe book is not food.\nWheel에 그려진 여러가지의 action pictures중에 \nlike, don't like를 말해보았어요.\nI like ~\nI don't like ~\n\n🐝 Literacy\n'Magic e'\n_ide, _ike의 단어들을 flashcards로 리뷰하고,\nFishing game을 하며 단어 읽기 연습을 해보았어요.\n\n🐝 English Numeracy\nGarden 에서 Ollie가 가져간 flowers를 빼고 남은 flowers를 세어보고 문장으로 말해보았어요.\nCan I have ____ flowers?\nI have ____ flowers left.\n\n즐거운 저녁 시간 보내세요 🩷",
+      "post_date": "2026-12-02",
+      "images": [],
+      "summary": "Phonics 숙제(p.18-21)를 다음 주 수요일까지 완료하여 제출해 주시고, 내일 ETM 수업을 위해 편한 복장으로 등원시켜 주세요.",
+      "created_at": "2026-12-02T09:21:48"
+    },
+    {
+      "id": 46,
+      "external_id": "kn_공지사항_74579438",
+      "source_type": "공지사항",
+      "title": "26년도 4분기 교재비 안내",
+      "content": "안녕하세요, 헬렌도론입니다.\n\n5세 4분기(12월~2월) 교재비를 안내드립니다.\n\n[교재비 입금 계좌]\n기업은행 986-020026-04-011\n예금주: 헬렌도론코리아(주)\n\n[납부 기간]\n12월 2일(수) ~ 12월 8일(화)\n\n무통장 입금으로 납부 부탁드리며, 입금 시 원아명으로 입금 부탁드립니다.\n\n기타 문의사항은 원으로 연락 주시기 바랍니다.\n감사합니다.",
+      "post_date": "2026-12-02",
+      "images": [
+        "https://objectstorage.kr-central-2.kakaocloud.com/v1/b8ecedebfc3145d688ee47c9cb58f307/up-prod-293/kcp-261202/01m8tmexw1wg2v2zka7pxx9svf/original.png"
+      ],
+      "summary": "2026년 4분기(12월~2월) 교재비 총 195,500원을 12월 8일(화)까지 지정된 계좌로 원아명(이주원)을 기재하여 입금해야 합니다.",
+      "created_at": "2026-12-02T09:21:48"
+    },
     {
       "id": 45,
       "external_id": "kn_알림장_1491109678",
@@ -1923,6 +1947,24 @@
       "created_at": "2026-11-25T03:51:32"
     },
     {
+      "id": 119,
+      "post_id": 47,
+      "target_date": "2026-12-03",
+      "date_label": "12월 3일 (목)",
+      "event_title": "ETM 수업",
+      "category": "복장",
+      "item_text": "활동하기 편한 복장 등원",
+      "detail": "ETM 수업 활동을 위해 움직임이 편한 옷을 입혀주세요.",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-02T09:21:48"
+    },
+    {
       "id": 33,
       "post_id": 16,
       "target_date": "2026-12-07",
@@ -2034,6 +2076,24 @@
       "created_at": "2026-12-01T09:24:05"
     },
     {
+      "id": 118,
+      "post_id": 46,
+      "target_date": "2026-12-08",
+      "date_label": "12월 8일 (화)",
+      "event_title": "4분기 교재비 납부",
+      "category": "해야할일",
+      "item_text": "4분기 교재비 195,500원 입금",
+      "detail": "기업은행 986-020026-04-011 (헬렌도론코리아), 반드시 원아명 '이주원'으로 입금",
+      "contacts": [
+        {
+          "name": "헬렌도론 (원 대표번호)",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-02T09:21:48"
+    },
+    {
       "id": 42,
       "post_id": 21,
       "target_date": "2026-12-09",
@@ -2063,6 +2123,24 @@
       "contacts": [],
       "is_checked": 0,
       "created_at": "2026-11-27T08:21:11"
+    },
+    {
+      "id": 120,
+      "post_id": 47,
+      "target_date": "2026-12-09",
+      "date_label": "12월 9일 (수)",
+      "event_title": "Phonics 숙제 제출",
+      "category": "해야할일",
+      "item_text": "Phonics 숙제 완료 및 제출",
+      "detail": "Go far with phonics 3 Homework Book p.18-21 완료 후 원으로 보내기",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-02T09:21:48"
     },
     {
       "id": 74,
