@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-03 13:59",
+  "updated_at": "2026-12-03 18:32",
   "child_info": "HelenDoron (2026 5yrs Honeybees)",
   "posts": [
+    {
+      "id": 48,
+      "external_id": "kn_알림장_1492560371",
+      "source_type": "알림장",
+      "title": "✅️ 내일은 P.E 수업이 있습니다.",
+      "content": "✅️ 내일은 P.E 수업이 있습니다.\n활동하기 편한 복장으로 등원합니다!\n\n✅️ 4분기 라즈키즈 관련 안내 드립니다.\n*RAZ -KIDS 점수 획득기간 :11/23(월)~2/21(일)\n*목표점수 : 3,500점\n4분기도 모두 화이팅입니다!! 🫶\n\n✅️ 겨울방학은 12/23(수)~1/5(화) 까지입니다.\n1/6(수)에 등원합니다!\n\n✅️ 12월 남은 주요 일정들입니다.\n• 크리스마스 공연 촬영 - 12/8(화)\n• 크리스마스 5세 단체영상 촬영 -12/15(화)\n• 12월 생일파티 (sewoo, Yuyeong) - 12/17(목)\n• 크리스마스 공연 및 산타 행사 - 12/18(금)\n\n\n🐝 Literacy\n'Magic e'\n_ide, _ike, 의 단어들을 리뷰하고, \n두 명이 한팀이 되어 단어의 짝을 맞추는 게임을 해보았어요.\n\n🐝 Exploring Our World\nIce 🧊\nFrozen water bottle, Ice cubes 를 보고 어떻게 보이는지 자유롭게 말해보았어요.\nIt's shaped like...\nIce cubes 를 만져보고 어떤 느낌인지 말해보았어요.\nHow does it feel?\nIt feels ...\nMelting \nIce cubes위에 hot water를 부었을때 어떻게 변하는지 관찰해 보았어요.\nWhat is happening to the ice?\nIt's melting!\n\n🐝 Hands On Expression\n- Build a Scarecrow \n\n🐝 ETM\nDance 동작을 배워보았어요.\n\n편안한 저녁 보내세요 🩷",
+      "post_date": "2026-12-03",
+      "images": [],
+      "summary": "12월 주요 촬영 및 행사 일정, 겨울방학 안내와 함께 내일 P.E 수업을 위한 편한 복장 등원을 안내합니다.",
+      "created_at": "2026-12-03T09:32:01"
+    },
     {
       "id": 47,
       "external_id": "kn_알림장_1491776496",
@@ -1965,6 +1976,37 @@
       "created_at": "2026-12-02T09:21:48"
     },
     {
+      "id": 122,
+      "post_id": 48,
+      "target_date": "2026-12-03",
+      "date_label": "12월 3일 (목)",
+      "event_title": "4분기 라즈키즈",
+      "category": "해야할일",
+      "item_text": "라즈키즈 목표 점수 달성",
+      "detail": "2/21(일)까지 목표 점수 3,500점 획득 (획득기간: 11/23~2/21)",
+      "contacts": [],
+      "is_checked": 0,
+      "created_at": "2026-12-03T09:32:01"
+    },
+    {
+      "id": 121,
+      "post_id": 48,
+      "target_date": "2026-12-04",
+      "date_label": "12월 4일 (금)",
+      "event_title": "P.E 수업",
+      "category": "복장",
+      "item_text": "P.E 수업 편한 복장",
+      "detail": "활동하기 편한 복장으로 등원합니다.",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-03T09:32:01"
+    },
+    {
       "id": 33,
       "post_id": 16,
       "target_date": "2026-12-07",
@@ -2092,6 +2134,19 @@
       ],
       "is_checked": 0,
       "created_at": "2026-12-02T09:21:48"
+    },
+    {
+      "id": 123,
+      "post_id": 48,
+      "target_date": "2026-12-08",
+      "date_label": "12월 8일 (화)",
+      "event_title": "크리스마스 공연 촬영",
+      "category": "행사",
+      "item_text": "크리스마스 공연 촬영",
+      "detail": "12월 8일 화요일에 공연 촬영이 진행됩니다.",
+      "contacts": [],
+      "is_checked": 0,
+      "created_at": "2026-12-03T09:32:01"
     },
     {
       "id": 42,
@@ -2246,6 +2301,19 @@
       "created_at": "2026-11-27T08:21:11"
     },
     {
+      "id": 124,
+      "post_id": 48,
+      "target_date": "2026-12-15",
+      "date_label": "12월 15일 (화)",
+      "event_title": "단체영상 촬영",
+      "category": "행사",
+      "item_text": "5세 단체영상 촬영",
+      "detail": "12월 15일 화요일에 크리스마스 단체영상 촬영이 있습니다.",
+      "contacts": [],
+      "is_checked": 0,
+      "created_at": "2026-12-03T09:32:01"
+    },
+    {
       "id": 44,
       "post_id": 21,
       "target_date": "2026-12-16",
@@ -2324,6 +2392,19 @@
       "contacts": [],
       "is_checked": 0,
       "created_at": "2026-11-27T08:21:11"
+    },
+    {
+      "id": 125,
+      "post_id": 48,
+      "target_date": "2026-12-17",
+      "date_label": "12월 17일 (목)",
+      "event_title": "12월 생일파티",
+      "category": "행사",
+      "item_text": "12월 생일파티",
+      "detail": "Sewoo, Yuyeong 어린이의 생일파티가 진행됩니다.",
+      "contacts": [],
+      "is_checked": 0,
+      "created_at": "2026-12-03T09:32:01"
     },
     {
       "id": 34,
