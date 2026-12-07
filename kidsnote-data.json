@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-07 12:56",
+  "updated_at": "2026-12-07 17:31",
   "child_info": "HelenDoron (2026 5yrs Honeybees)",
   "posts": [
+    {
+      "id": 53,
+      "external_id": "kn_알림장_1494124858",
+      "source_type": "알림장",
+      "title": "✅️ 내일은 크리스마스 공연 촬영 날입니다.",
+      "content": "✅️ 내일은 크리스마스 공연 촬영 날입니다.\n개인 의상을 입고 등원합니다!!\n💁‍♂️ 남자친구들 : 원복바지, 아이보리(크림색) 터틀넥\n💁‍♀️ 여자친구들 : 아이보리(크림색) 터틀넥, 흰 타이즈\n\n✅️ 내일 Show&Tell 발표자는 Seongyu, Joowon입니다.\n주제에 맞게 준비해서 보내주세요!\n\n✅️ 내일은 Library 수업이 있는 날입니다.\n대여해드린 도서 5권을 챙겨서 보내주세요!\n\n\n🐝 Speaking\n- Animals & Counting\nBird, Fish, Sheep, Whale의 단어를 flashcards로 익히고, 동물 그림이 들어 있는 봉투를 활용하여 동물의 이름을 익히고, 개수를 묻고 답하는 연습을 해보았어요.\nHow many crows are there?\nI see one crow.\nHow many birds are there?\n- New Year's Eve Party\nNew Year's Eve, Happy New Year! \n의 뜻을 익혀보았어요.\nLook! This is a house party.\nThis is a New Year's party.\nIt's New Year's Eve tonight! Hurray!\n다양한 파티 사진을 보며 파티의 모습을 살펴보고,\n새해 카운트다운을 영어로 외쳐보았어요.\n10부터 숫자를 세며 \"Happy New Year!\"라고 신나게 외쳐보았답니다.\nClothes, Accessories, Bow tie의 뜻을 익혀보았어요.\n옷을 입어보는 상황을 생각하며, \nTry something on! 이라는 표현을 말해보았어요.\n옷과 관련된 단어 및 친구의 옷차림을 칭찬하는 표현도 알아보았어요.\n\n🐝 literacy\n'Magic e'\n_ime, _ine 의 단어들을 익혀보았어요.\n(lime, time, nine, vine, pine, line)\n'Take Out' 보드판에 숨겨진 단어를 찾아 읽어보는 게임을 해보았어요.\n\n🐝 English Numeracy\nCube, cuboid, pyramid, cylinder의 단어 이름을 리뷰하고 게임을 해보았어요.\n3d shapes Bracelet 만들어보고, 한명씩 앞으로 나가 친구들에게 소개하는 시간을 가져보았어요.\nLook at my bracelet!\nI made a bracelet with five 3D shapes.\nThis is a cube.\nThis is a sphere.\nThis is a cylinder.\nThis is a cone.\nThis is a pyramid.\nI love my colorful bracelet!\n\n🐝 ETM\nDance 동작들을 배워보았어요.\n\n편안한 저녁 시간 보내세요 💕",
+      "post_date": "2026-12-07",
+      "images": [],
+      "summary": "12월 8일(화) 크리스마스 공연 촬영을 위한 전용 복장 착용과 이주원 어린이의 Show&Tell 발표 준비, 그리고 대여 도서 5권 반납이 필요합니다.",
+      "created_at": "2026-12-07T08:31:23"
+    },
     {
       "id": 52,
       "external_id": "kn_알림장_1493210625",
@@ -2311,6 +2322,60 @@
       "contacts": [],
       "is_checked": 0,
       "created_at": "2026-12-03T09:32:01"
+    },
+    {
+      "id": 136,
+      "post_id": 53,
+      "target_date": "2026-12-08",
+      "date_label": "12월 8일 (화)",
+      "event_title": "크리스마스 공연 촬영",
+      "category": "복장",
+      "item_text": "공연 촬영 의상 착용",
+      "detail": "남아: 원복바지, 아이보리 터틀넥 / 여아: 아이보리 터틀넥, 흰 타이즈",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-07T08:31:23"
+    },
+    {
+      "id": 137,
+      "post_id": 53,
+      "target_date": "2026-12-08",
+      "date_label": "12월 8일 (화)",
+      "event_title": "Show&Tell 발표",
+      "category": "해야할일",
+      "item_text": "Show&Tell 발표 준비",
+      "detail": "발표자: 이주원 / 주제에 맞게 발표 내용 및 자료 준비하여 등원",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-07T08:31:23"
+    },
+    {
+      "id": 138,
+      "post_id": 53,
+      "target_date": "2026-12-08",
+      "date_label": "12월 8일 (화)",
+      "event_title": "Library 수업",
+      "category": "준비물",
+      "item_text": "대여 도서 5권 반납",
+      "detail": "기존에 대여했던 도서 5권을 모두 챙겨서 보내주세요.",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-07T08:31:23"
     },
     {
       "id": 42,
