@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-10 13:35",
+  "updated_at": "2026-12-10 18:02",
   "child_info": "HelenDoron (2026 5yrs Honeybees)",
   "posts": [
+    {
+      "id": 58,
+      "external_id": "kn_알림장_1496255417",
+      "source_type": "알림장",
+      "title": "✅️ 내일은 P.E 수업이 있습니다.",
+      "content": "✅️ 내일은 P.E 수업이 있습니다.\n활동하기 편한 복장으로 등원합니다!\n\n✅️ 내일 Show&Tell 발표자는 Se-A, Sally 입니다.\n주제에 맞게 준비해서 보내주세요!\n\n\n🐝 Speaking\nColors & Nature \nRed, Yellow, Green, Blue, Pink, Violet, Black 등 다양한 색깔을 플래시카드 게임을 하며 익혀보았어요.\n또, Grass, Sky, Strawberry, Sun의 단어를 색깔과 연결하여 문장으로 표현해 보았어요.\nWhat is green?\nThe grass is green.\nWhat is yellow?\nThe sun is yellow.\nHead, Tummy, Mouth, Nose, Eyes, Ears, Shoulders, Toes, Hands등 신체 부위의 이름을 익히고,\nTouch your head. \nTouch your tummy.\nTouch your nose.\n와 같은 문장을 듣고 해당 신체 부위를 직접 터치하는 게임을 해보았어요.\nMagic Wand를 이용해 마법사가 되어보는 activity를 해보았어요.\nAbra-cadabra!\nI will turn you boys and girls into frogs!\n마법 주문을 외우며 친구들을 개구리(Frogs)로 변신시키는 상상 놀이를 통해 Turn into 표현을 재미있게 익혀보았어요.\n\n🐝 Literacy\n'Magic e'\n_ime, _ine 의 단어들을 리뷰하고, \n뽑기 기계에서 뽑은 캡슐을 열어 나온 단어를 읽어보는 게임을 해보았어요.\n\n🐝 Exploring Our World\nSalt & Ice Experiment\n소금(Salt)과 얼음(Ice), 물(Water)을 이용한 실험을 해보았어요.\n얼음 조각(Ice cubes)을 손에 올려놓고 얼음이 녹으면서 생기는 물(Water)을 관찰해 보고,\n얼음 위에 소금을 뿌려 보며 소금이 얼음에 어떤 변화를 주는지 살펴보았어요.\n두번째 실험으로 투명한 병에 물과 소금을 넣고 흔들어 보았어요.\n병 안의 소금이 어떻게 변하는지 관찰하며 직접 흔들어 보고, 소금이 물과 섞여 소금물(Saltwater)이 되는 과정도 관찰해 보았어요.\n완성된 소금물을 맛보며 짠맛도 느껴보았어요.\n얼음물에 숟가락을 넣고 저어 보는(Stirring) 활동을 하며\n\"I am stirring!\"이라고 말해보았어요.\nMixing(섞기), Freezing(얼기), Melting(녹기) 단어를 익히고,\nFollow the Leader 게임을 하며 선생님이 말하는 단어에 맞춰 몸으로 표현해 보았어요.\n\n🐝 Hands On Expression\n- Geo Faces\n\n🐝 ETM\nDance 동작을 배워보았어요.\n\n편안한 저녁 보내세요 🩷",
+      "post_date": "2026-12-10",
+      "images": [],
+      "summary": "12월 11일 금요일 P.E 수업을 위한 편한 복장 등원 안내 및 금일 진행된 색깔·신체 부위 학습, 소금물 과학 실험 등 활동 보고입니다.",
+      "created_at": "2026-12-10T09:02:12"
+    },
     {
       "id": 57,
       "external_id": "kn_알림장_1496028077",
@@ -2603,6 +2614,24 @@
       "contacts": [],
       "is_checked": 0,
       "created_at": "2026-12-09T08:58:28"
+    },
+    {
+      "id": 148,
+      "post_id": 58,
+      "target_date": "2026-12-11",
+      "date_label": "12월 11일 (금)",
+      "event_title": "P.E 수업",
+      "category": "복장",
+      "item_text": "활동하기 편한 복장 등원",
+      "detail": "내일 P.E 수업이 예정되어 있으니 아이가 활동하기 편한 옷을 입혀서 보내주세요.",
+      "contacts": [
+        {
+          "name": "원 대표전화",
+          "phone": "031-613-1062"
+        }
+      ],
+      "is_checked": 0,
+      "created_at": "2026-12-10T09:02:12"
     },
     {
       "id": 74,
